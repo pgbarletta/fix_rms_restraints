@@ -1,0 +1,6 @@
+-O -p unisc_redummy.parm7 -c novelcrd.rst7 -i 2inputs/0.00000000_ti.mdin -o t8/0.00000000_ti.mdout -r t8/0.00000000_ti.rst7 -x t8/0.00000000_ti.nc -lambda_sch sch_linear_inc.sch -ref crd.rst7
+-O -p unisc_redummy.parm7 -c novelcrd.rst7 -i 2inputs/0.20000000_ti.mdin -o t8/0.20000000_ti.mdout -r t8/0.20000000_ti.rst7 -x t8/0.20000000_ti.nc -lambda_sch sch_linear_inc.sch -ref crd.rst7
+-O -p unisc_redummy.parm7 -c novelcrd.rst7 -i 2inputs/0.40000000_ti.mdin -o t8/0.40000000_ti.mdout -r t8/0.40000000_ti.rst7 -x t8/0.40000000_ti.nc -lambda_sch sch_linear_inc.sch -ref crd.rst7
+-O -p unisc_redummy.parm7 -c novelcrd.rst7 -i 2inputs/0.60000000_ti.mdin -o t8/0.60000000_ti.mdout -r t8/0.60000000_ti.rst7 -x t8/0.60000000_ti.nc -lambda_sch sch_linear_inc.sch -ref crd.rst7
+-O -p unisc_redummy.parm7 -c novelcrd.rst7 -i 2inputs/0.80000000_ti.mdin -o t8/0.80000000_ti.mdout -r t8/0.80000000_ti.rst7 -x t8/0.80000000_ti.nc -lambda_sch sch_linear_inc.sch -ref crd.rst7
+-O -p unisc_redummy.parm7 -c novelcrd.rst7 -i 2inputs/1.00000000_ti.mdin -o t8/1.00000000_ti.mdout -r t8/1.00000000_ti.rst7 -x t8/1.00000000_ti.nc -lambda_sch sch_linear_inc.sch -ref crd.rst7

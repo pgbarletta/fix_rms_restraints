@@ -1,0 +1,14 @@
+source leaprc.protein.ff19SB
+source leaprc.phosaa19SB
+loadamberparams frcmod.ff19SB
+source leaprc.gaff2
+source leaprc.water.opc
+
+loadamberparams wcn.frcmod
+loadoff wcn.lib
+
+x = loadpdb ligand.pdb
+solvateOct x OPCBOX 0 999
+saveamberparm x hunisc.parm7 hligand.rst7
+
+quit

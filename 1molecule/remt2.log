@@ -1,0 +1,76 @@
+# Replica Exchange log file
+# numexchg is         10
+# REMD filenames:
+#   remlog= ./remt2.log
+#   remtype= rem.type
+# Rep#, Neibr#, Temp0, PotE(x_1), PotE(x_2), left_fe, right_fe, Success, Success rate (i,i+1)
+# exchange        1
+     1    -1      0.00      0.00      0.00       NaN      0.00    F        0.00
+     2     3      0.00      0.83      0.83      0.00       NaN    F        0.00
+     3     2      0.00      1.65      1.65       NaN      0.00    F        0.00
+     4     5      0.00      2.48      2.48      0.00       NaN    F        0.00
+     5     4      0.00      3.30      3.30       NaN      0.00    F        0.00
+     6    -1      0.00      4.13      0.00       NaN      0.00    F        0.00
+# exchange        2
+     1     2      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     1      0.00      0.42      0.83       NaN       NaN    F        0.00
+     3     4      0.00      0.36      0.10       NaN       NaN    F        0.00
+     4     3      0.00      0.15      0.53       NaN       NaN    F        0.00
+     5     6      0.00      0.03      0.11       NaN       NaN    F        0.00
+     6     5      0.00      0.13      0.03       NaN      0.00    F        0.00
+# exchange        3
+     1    -1      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     3      0.00      0.01      0.27       NaN       NaN    F        0.00
+     3     2      0.00      0.55      0.01       NaN       NaN    F        0.00
+     4     5      0.00      1.93      2.41       NaN       NaN    F        0.00
+     5     4      0.00      3.21      2.58       NaN       NaN    F        0.00
+     6    -1      0.00      3.67      0.00       NaN      0.00    F        0.00
+# exchange        4
+     1     2      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     1      0.00      0.38      0.83       NaN       NaN    F        0.00
+     3     4      0.00      1.58      0.73       NaN       NaN    F        0.00
+     4     3      0.00      1.10      2.37       NaN       NaN    F        0.00
+     5     6      0.00      0.19      0.67       NaN       NaN    F        0.00
+     6     5      0.00      0.83      0.24       NaN      0.00    F        0.00
+# exchange        5
+     1    -1      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     3      0.00      0.80      0.14       NaN       NaN    F        0.00
+     3     2      0.00      0.27      1.60       NaN       NaN    F        0.00
+     4     5      0.00      0.81      2.26       NaN       NaN    F        0.00
+     5     4      0.00      3.02      1.08       NaN       NaN    F        0.00
+     6    -1      0.00      2.95      0.00       NaN      0.00    F        0.00
+# exchange        6
+     1     2      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     1      0.00      0.48      0.83       NaN       NaN    F        0.00
+     3     4      0.00      0.69      1.41       NaN       NaN    F        0.00
+     4     3      0.00      2.11      1.04       NaN       NaN    F        0.00
+     5     6      0.00      0.37      1.24       NaN       NaN    F        0.00
+     6     5      0.00      1.55      0.46       NaN      0.00    F        0.00
+# exchange        7
+     1    -1      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     3      0.00      0.05      0.75       NaN       NaN    F        0.00
+     3     2      0.00      1.50      0.10       NaN       NaN    F        0.00
+     4     5      0.00      0.15      2.16       NaN       NaN    F        0.00
+     5     4      0.00      2.88      0.20       NaN       NaN    F        0.00
+     6    -1      0.00      2.13      0.00       NaN      0.00    F        0.00
+# exchange        8
+     1     2      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     1      0.00      0.31      0.83       NaN       NaN    F        0.00
+     3     4      0.00      0.24      1.51       NaN       NaN    F        0.00
+     4     3      0.00      2.27      0.37       NaN       NaN    F        0.00
+     5     6      0.00      0.47      2.05       NaN       NaN    F        0.00
+     6     5      0.00      2.57      0.59       NaN      0.00    F        0.00
+# exchange        9
+     1    -1      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     3      0.00      0.75      0.38       NaN       NaN    F        0.00
+     3     2      0.00      0.76      1.51       NaN       NaN    F        0.00
+     4     5      0.00      0.54      2.09       NaN       NaN    F        0.00
+     5     4      0.00      2.79      0.72       NaN       NaN    F        0.00
+     6    -1      0.00      1.00      0.00       NaN      0.00    F        0.00
+# exchange       10
+     1     2      0.00      0.00      0.00       NaN       NaN    F        0.00
+     2     1      0.00      0.56      0.83       NaN       NaN    F        0.00
+     3     4      0.00      1.50      0.95       NaN       NaN    F        0.00
+     4     3      0.00      1.42      2.25       NaN       NaN    F        0.00
+     5     6      0.00      0.58      2.84       NaN       NaN    F        0.00
+     6     5      0.00      3.55      0.73       NaN      0.00    F        0.00

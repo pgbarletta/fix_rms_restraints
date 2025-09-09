@@ -1,0 +1,65 @@
+set pagination off
+set logging file gdb.output
+set logging off
+set cuda break_on_launch none
+
+# b gti_f95.cpp:66
+b gti_energies_kernels.cu:1329
+# b gti_gpuContext.cpp:746
+n
+n
+n
+set var att = true
+c
+
+# b gti_general_kernels.cu:563
+# b gti_general_kernels.cu:579
+# b gti_general_kernels.cu:634
+
+p *cSim.pAllLambdaWeight[8][1]@6
+
+b gti_energies_kernels.cu:1277
+
+# b kForcesUpdate.cu:720
+# b kForcesUpdate.cu:705
+# b gpu.cpp:11425
+
+# b runmd.F90:2116
+# b gti_general_kernels.cu:555
+# b gti_general_kernels.cu:669
+# b gti_f95.cpp:2319
+
+c
+
+# python
+# x = gdb.parse_and_eval("x")
+# print(x)
+# 
+# diff = gdb.parse_and_eval("diff")
+# print(diff)
+# 
+# new_diff = gdb.parse_and_eval("new_diff")
+# print(new_diff)
+# 
+# stride=64
+# stride3=192
+# stride35=960
+# pForceAccumulator = gdb.parse_and_eval("cSim.__b_20base_simulationConst.pForceAccumulator")
+# ONEOVERFORCESCALE = gdb.parse_and_eval("ONEOVERFORCESCALE")
+# for i in range(stride3*5):
+#   f = pForceAccumulator[i].cast(gdb.lookup_type("double"))
+#   fd = f*ONEOVERFORCESCALE
+#   if abs(fd) > 0.001:
+#     div = i // stride3
+#     shift3 = i - (div * stride3)
+#     shift = shift3 / 3
+#     print(f"[{i}, {shift3}, {shift}] {fd}")
+# end
+# 
+# p cSim.pTIForce[394] * ONEOVERFORCESCALEF
+# p cSim.pTIForce[418] * ONEOVERFORCESCALEF
+# 
+# 
+# b kForcesUpdate.cu:720
+# c
+
